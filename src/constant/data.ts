@@ -1,0 +1,25 @@
+const SampleData = [
+    {
+        "id": 1,
+        "amount": 5000,
+        "type": "credit",
+        "status": "success",
+        "date": "2026-02-15"
+    },
+    {
+        "id": 2,
+        "amount": 2000,
+        "type": "debit",
+        "status": "failed",
+        "date": "2026-02-16"
+    },
+    {
+        "id": 3,
+        "amount": 12000,
+        "type": "credit",
+        "status": "success",
+        "date": "2026-02-17"
+    }
+]
+
+export default SampleData
